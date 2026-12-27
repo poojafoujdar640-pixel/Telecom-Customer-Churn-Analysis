@@ -1,0 +1,117 @@
+Execution exit code: 0
+
+STDOUT (last 100 lines):
+Dependents                                                    
+No                     4933               1543           31.28
+Yes                    2110                326           15.45
+
+--- PhoneService ---
+              total_customers  churned_customers  churn_rate_pct
+PhoneService                                                    
+Yes                      6361               1699           26.71
+No                        682                170           24.93
+
+--- MultipleLines ---
+                  total_customers  churned_customers  churn_rate_pct
+MultipleLines                                                       
+Yes                          2971                850           28.61
+No                           3390                849           25.04
+No phone service              682                170           24.93
+
+--- InternetService ---
+                 total_customers  churned_customers  churn_rate_pct
+InternetService                                                    
+Fiber optic                 3096               1297           41.89
+DSL                         2421                459           18.96
+No                          1526                113            7.40
+
+--- OnlineSecurity ---
+                     total_customers  churned_customers  churn_rate_pct
+OnlineSecurity                                                         
+No                              3498               1461           41.77
+Yes                             2019                295           14.61
+No internet service             1526                113            7.40
+
+--- OnlineBackup ---
+                     total_customers  churned_customers  churn_rate_pct
+OnlineBackup                                                           
+No                              3088               1233           39.93
+Yes                             2429                523           21.53
+No internet service             1526                113            7.40
+
+--- DeviceProtection ---
+                     total_customers  churned_customers  churn_rate_pct
+DeviceProtection                                                       
+No                              3095               1211           39.13
+Yes                             2422                545           22.50
+No internet service             1526                113            7.40
+
+--- TechSupport ---
+                     total_customers  churned_customers  churn_rate_pct
+TechSupport                                                            
+No                              3473               1446           41.64
+Yes                             2044                310           15.17
+No internet service             1526                113            7.40
+
+--- StreamingTV ---
+                     total_customers  churned_customers  churn_rate_pct
+StreamingTV                                                            
+No                              2810                942           33.52
+Yes                             2707                814           30.07
+No internet service             1526                113            7.40
+
+--- StreamingMovies ---
+                     total_customers  churned_customers  churn_rate_pct
+StreamingMovies                                                        
+No                              2785                938           33.68
+Yes                             2732                818           29.94
+No internet service             1526                113            7.40
+
+--- Contract ---
+                total_customers  churned_customers  churn_rate_pct
+Contract                                                          
+Month-to-month             3875               1655           42.71
+One year                   1473                166           11.27
+Two year                   1695                 48            2.83
+
+--- PaperlessBilling ---
+                  total_customers  churned_customers  churn_rate_pct
+PaperlessBilling                                                    
+Yes                          4171               1400           33.57
+No                           2872                469           16.33
+
+--- PaymentMethod ---
+                           total_customers  churned_customers  churn_rate_pct
+PaymentMethod                                                                
+Electronic check                      2365               1071           45.29
+Mailed check                          1612                308           19.11
+Bank transfer (automatic)             1544                258           16.71
+Credit card (automatic)               1522                232           15.24
+
+==========================================================
+CHURN RATE BY TENURE GROUP
+==========================================================
+              total_customers  churned_customers  churn_rate_pct
+TenureGroup                                                     
+0-24 months              3210               1331           41.46
+25-48 months             1594                325           20.39
+49-72 months             2239                213            9.51
+Saved chart: /mnt/data/Telecom-Customer-Churn-Analysis/outputs/churn_rate_by_seniorcitizen.png
+Saved chart: /mnt/data/Telecom-Customer-Churn-Analysis/outputs/churn_rate_by_internetservice.png
+Saved chart: /mnt/data/Telecom-Customer-Churn-Analysis/outputs/churn_rate_by_techsupport.png
+Saved chart: /mnt/data/Telecom-Customer-Churn-Analysis/outputs/churn_rate_by_contract.png
+Saved chart: /mnt/data/Telecom-Customer-Churn-Analysis/outputs/churn_rate_by_paymentmethod.png
+
+STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+/mnt/data/Telecom-Customer-Churn-Analysis/telecom_churn_analysis.py:100: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  data.groupby(column, dropna=False)
